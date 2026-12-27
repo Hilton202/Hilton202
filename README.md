@@ -6,6 +6,7 @@
 
 [![Demo Controle de Gastos](https://img.shields.io/badge/💰_Controle_de_Gastos-demo_no_ar-2563eb?style=for-the-badge)](https://controle-de-gastos-hilton.netlify.app)
 [![Demo Aprenda a Programar](https://img.shields.io/badge/💻_Aprenda_a_Programar-demo_no_ar-7c3aed?style=for-the-badge)](https://aprenda-a-programar-hilton.netlify.app)
+[![Demo Minhas Tarefas](https://img.shields.io/badge/✅_Minhas_Tarefas-demo_no_ar-059669?style=for-the-badge)](https://minhas-tarefas-api-3fvg.onrender.com)
 
 </div>
 
@@ -23,6 +24,11 @@ Plataforma de aprendizado para quem nunca teve contato com tecnologia, desenhada
 
 **▶️ [Testar a demo](https://aprenda-a-programar-hilton.netlify.app)** · `JavaScript` `React` `HTML/CSS` `PWA`
 
+### ✅ [Minhas Tarefas](https://github.com/Hilton202/minhas-tarefas)
+Lista de tarefas **full-stack com conta e nuvem**: cadastro e login com senha protegida (hash bcrypt + JWT), API REST própria em Node/Express, banco de dados SQLite e front React — cada usuário vê só as próprias tarefas, com prioridade, prazo, filtros e busca. Tem botão de demonstração para testar sem cadastrar.
+
+**▶️ [Testar a demo](https://minhas-tarefas-api-3fvg.onrender.com)** · `React` `Node.js` `Express` `SQLite` `JWT`
+
 ## 🛠️ Stack e o que estou estudando
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
@@ -36,11 +42,11 @@ Plataforma de aprendizado para quem nunca teve contato com tecnologia, desenhada
 - 🎯 **Agora:** JavaScript e React na prática — construindo, publicando e iterando com feedback real
 - 📚 **Base:** fundamentos de TI e redes, lógica de programação
 - 🌎 **Inglês técnico** em evolução diária
-- 🔭 **Próximo passo:** Node.js/APIs e SQL para fechar o ciclo full-stack júnior
+- 🔭 **Próximo passo:** aprofundar Node.js/SQL (Postgres) e testes automatizados
 
 ## 💡 Como eu trabalho
 
-- **Publico cedo, melhoro com feedback** — os dois projetos acima nasceram, foram testados por usuários reais e ganharam dezenas de melhorias em dias
+- **Publico cedo, melhoro com feedback** — os projetos acima nasceram, foram testados por usuários reais e ganharam dezenas de melhorias em dias
 - **Penso no usuário final** — linguagem simples, acessível para quem nunca mexeu com tecnologia
 - **Aprendo construindo** — documentação e teoria viram código no mesmo dia
 
