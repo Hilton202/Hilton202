@@ -4,8 +4,8 @@
 
 ### Desenvolvedor em evolução, construindo produtos reais para a web — do problema até o link no ar 🚀
 
-[![Demo Controle de Gastos](https://img.shields.io/badge/💰_Controle_de_Gastos-demo_no_ar-2563eb?style=for-the-badge)](https://dynamic-cucurucho-b86ac2.netlify.app)
-[![Demo Aprenda a Programar](https://img.shields.io/badge/💻_Aprenda_a_Programar-demo_no_ar-7c3aed?style=for-the-badge)](https://gilded-bienenstitch-dfb896.netlify.app)
+[![Demo Controle de Gastos](https://img.shields.io/badge/💰_Controle_de_Gastos-demo_no_ar-2563eb?style=for-the-badge)](https://controle-de-gastos-hilton.netlify.app)
+[![Demo Aprenda a Programar](https://img.shields.io/badge/💻_Aprenda_a_Programar-demo_no_ar-7c3aed?style=for-the-badge)](https://aprenda-a-programar-hilton.netlify.app)
 
 </div>
 
@@ -16,12 +16,12 @@
 ### 💰 [Controle de Gastos](https://github.com/Hilton202/controle_de_gasto)
 App de finanças pessoais que não só registra gastos — ele **aconselha**: assistente de economia baseado em regras (50/30/20), simulador de corte de gastos, meta de economia com progresso, filtro por mês com comparativo, gráfico de evolução, backup/restauração e modo escuro.
 
-**▶️ [Testar a demo](https://dynamic-cucurucho-b86ac2.netlify.app)** · `React` `Vite` `Recharts` `localStorage`
+**▶️ [Testar a demo](https://controle-de-gastos-hilton.netlify.app)** · `React` `Vite` `Recharts` `localStorage`
 
 ### 💻 [Aprenda a Programar do Zero](https://github.com/Hilton202/aprenda-a-programar)
 Plataforma de aprendizado para quem nunca teve contato com tecnologia, desenhada a partir de pesquisa do mercado de trabalho brasileiro: trilha de programação (lógica → HTML/CSS → JavaScript → React → Node → SQL → Git), trilha de hacker ético (redes → Linux → defesa/SOC) e aba de mercado com dados reais de vagas e salários. **30 lições jogáveis, 90 desafios práticos** com verificação automática — incluindo React rodando de verdade dentro do app, offline. Versão Windows (.exe) e iPhone (web app instalável).
 
-**▶️ [Testar a demo](https://gilded-bienenstitch-dfb896.netlify.app)** · `JavaScript` `React` `HTML/CSS` `PWA`
+**▶️ [Testar a demo](https://aprenda-a-programar-hilton.netlify.app)** · `JavaScript` `React` `HTML/CSS` `PWA`
 
 ## 🛠️ Stack e o que estou estudando
 
